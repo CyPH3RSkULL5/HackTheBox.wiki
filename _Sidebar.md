@@ -1,5 +1,3 @@
  * [Home]()
-  * [Connecting To The VPN]()
+  * [Connecting To The VPN](https://github.com/CyPH3RSkULL5/HackTheBox/wiki/How-To-Connect-To-The-HTB-VPN)
   * [NMap Scans]()
-  * [FOR240]
-  * [COR290]
