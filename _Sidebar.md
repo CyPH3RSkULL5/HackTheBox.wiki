@@ -1,5 +1,5 @@
- * [Home](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki)
-  * [Connecting To The VPN](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [NMap Scans](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-1-Tech-Journal)
+ * [Home]()
+  * [Connecting To The VPN]()
+  * [NMap Scans]()
   * [FOR240]
   * [COR290]
