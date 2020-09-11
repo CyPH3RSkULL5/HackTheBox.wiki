@@ -1,4 +1,5 @@
  * [Home]()
   * [Connecting To The VPN](https://github.com/CyPH3RSkULL5/HackTheBox/wiki/How-To-Connect-To-The-HTB-VPN)
   * [NMap Scans]()
- * [Machines](https://github.com/CyPH3RSkULL5/HackTheBox/wiki/HTB-Machine-Blunder)
+ * [Machines]
+  * [Blunder](https://github.com/CyPH3RSkULL5/HackTheBox/wiki/HTB-Machine-Blunder)
