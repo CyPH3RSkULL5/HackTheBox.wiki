@@ -15,7 +15,7 @@ Start by using the command: `nmap -sC -sV 10.10.10.27`
 
 you should see 4 services being hosted on the ip.
 
-[nmap picture]
+<img width="346" alt="chrome_4iYU1RGb9l" src="https://user-images.githubusercontent.com/36571775/107594512-0b380880-6be0-11eb-9f06-73b326dc7e9c.png">
 
 We can see that ports 445 and 1433 are open which are associated with file sharing (smb) and a SQL server
 
