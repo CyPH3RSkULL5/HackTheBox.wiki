@@ -1,4 +1,7 @@
-# Welcome to my HTB: Archetype Writeup
+
+Pre-Reqs:
+VPN pack downloaded
+VM environment download
 
 ***
 
@@ -126,4 +129,3 @@ input the password and you're in!
 now just cd to the desktop and read the flag!
 
 use dir, type, and cd to navigate
-
