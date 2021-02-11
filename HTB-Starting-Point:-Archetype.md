@@ -130,3 +130,6 @@ input the password and you're in!
 now just cd to the desktop and read the flag!
 
 use dir, type, and cd to navigate
+
+## Input the flag here
+https://www.hackthebox.eu/home/start
