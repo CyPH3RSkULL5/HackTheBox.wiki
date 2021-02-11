@@ -131,5 +131,6 @@ now just cd to the desktop and read the flag!
 
 use dir, type, and cd to navigate
 
-## Input the flag here
+## Input the flag here under: Archetype
+
 https://www.hackthebox.eu/home/start
