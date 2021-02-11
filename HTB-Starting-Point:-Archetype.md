@@ -28,7 +28,7 @@ We will use the following command to get a list of the shares:
 `smbclient -N -L \\\\10.10.10.27\\`
 
 We will see a couple shares come up.
-[pic]
+<img width="187" alt="chrome_Qd2cUsgsRC" src="https://user-images.githubusercontent.com/36571775/107594425-e2b00e80-6bdf-11eb-954c-a226e6f15ee6.png">
 
 Lets access the backup by typing: `smbclient -N -L \\\\10.10.10.27\\backups`
 
